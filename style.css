@@ -1,0 +1,32 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+header {
+  background-color: #ff84c6;
+  text-align: center;
+}
+
+body {
+  background-color: #ffb0dd;
+}
+
+footer {
+  background-color: #ff84c6;
+  text-align: center;
+
+}
+
+.espaco {
+  margin: 30px;
+}
+
+.cor {
+  background-color: #ff84c6;
+}
+
+.carousel-item>img {
+  max-height: 300px;
+  object-fit: cover;
+}
